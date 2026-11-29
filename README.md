@@ -188,6 +188,22 @@ NiloPT replaces most of the existing rasterization lighting tools from URP / Ass
 [![UserCreation88](images/preview/NiloPT_UserCreation88.avif)](images/full/NiloPT_UserCreation88.png?raw=true)
 [![UserCreation89](images/preview/NiloPT_UserCreation89.avif)](images/full/NiloPT_UserCreation89.png?raw=true)
 
+### The Wildcard Club 더 와일드카드 클럽 (https://www.youtube.com/@the_wildcard_club)
+- [THEWILDCARDCLUB (더 와일드카드 클럽) - Click Flick | Show! MusicCore | MBC261121방송](https://www.youtube.com/watch?v=1EbqtvjPffA)
+
+[![UserCreation113](images/preview/NiloPT_UserCreation113.avif)](images/full/NiloPT_UserCreation113.png?raw=true)
+[![UserCreation114](images/preview/NiloPT_UserCreation114.avif)](images/full/NiloPT_UserCreation114.png?raw=true)
+[![UserCreation115](images/preview/NiloPT_UserCreation115.avif)](images/full/NiloPT_UserCreation115.png?raw=true)
+[![UserCreation116](images/preview/NiloPT_UserCreation116.avif)](images/full/NiloPT_UserCreation116.png?raw=true)
+[![UserCreation117](images/preview/NiloPT_UserCreation117.avif)](images/full/NiloPT_UserCreation117.png?raw=true)
+[![UserCreation118](images/preview/NiloPT_UserCreation118.avif)](images/full/NiloPT_UserCreation118.png?raw=true)
+[![UserCreation119](images/preview/NiloPT_UserCreation119.avif)](images/full/NiloPT_UserCreation119.png?raw=true)
+[![UserCreation120](images/preview/NiloPT_UserCreation120.avif)](images/full/NiloPT_UserCreation120.png?raw=true)
+[![UserCreation121](images/preview/NiloPT_UserCreation121.avif)](images/full/NiloPT_UserCreation121.png?raw=true)
+[![UserCreation122](images/preview/NiloPT_UserCreation122.avif)](images/full/NiloPT_UserCreation122.png?raw=true)
+[![UserCreation123](images/preview/NiloPT_UserCreation123.avif)](images/full/NiloPT_UserCreation123.png?raw=true)
+[![UserCreation124](images/preview/NiloPT_UserCreation124.avif)](images/full/NiloPT_UserCreation124.png?raw=true)
+
 ### 하데스 HADES (https://www.youtube.com/@HADES_offi)
 - [키마 (KYMA) - '어린 나 (Little Me)' Official MV](https://www.youtube.com/watch?v=paCZO7G3YKE)
 
